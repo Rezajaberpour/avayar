@@ -1,0 +1,4 @@
+Silero VAD License (MIT License)
+Repository: https://github.com/snakers4/silero-vad
+Copyright (c) Silero Team
+Licensed under the MIT License.

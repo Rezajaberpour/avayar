@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">آوایار</string>
+    <string name="app_subtitle">دستیار صوتی کاملاً آفلاین فارسی</string>
+    <string name="offline_badge">کاملاً آفلاین • اندروید ۶ به بالا</string>
+    <string name="voice_parisa_label">صداهای فعال: پریسا، مانا، مایا (۲۴ کیلوهرتز مونو)</string>
+    <string name="nav_assistant">دستیار</string>
+    <string name="nav_reader">متن‌خوان</string>
+    <string name="nav_models">مدل‌ها</string>
+    <string name="nav_about">درباره</string>
+    <string name="mic_permission_rationale">برای دریافت صدا و پردازش آفلاین گفتار فارسی، دسترسی به میکروفون لازم است.</string>
+    <string name="grant_mic_permission">اعطای دسترسی</string>
+    <string name="stop_action">توقف</string>
+    <string name="import_models_button">انتخاب پوشه مدل‌ها</string>
+    <string name="verify_models_button">بررسی مدل‌ها</string>
+    <string name="attribution_tiny_ava">Powered by tiny-ava (Mehdi Allahyari / OncillaAI)</string>
+    <string name="sepahan_dadeh_zarrin_title">سپاهان داده زرین</string>
+    <string name="sepahan_dadeh_zarrin_desc">طراحی، توسعه و بهینه‌سازی اختصاصی دستیار صوتی آفلاین آوایار توسط تیم مهندسی سپاهان داده زرین.</string>
+</resources>

@@ -1,0 +1,4 @@
+Shenava-Rizeh v1.0 Sherpa-ONNX License (Apache License, Version 2.0)
+Model Repository: https://huggingface.co/PersianML/Shenava-Rizeh-v1.0-sherpa-onnx
+Authors: PersianML / Reza2kn
+Licensed under the Apache License, Version 2.0.

@@ -1,0 +1,4 @@
+Sherpa-ONNX License (Apache License, Version 2.0)
+Repository: https://github.com/k2-fsa/sherpa-onnx
+Copyright (c) Next-gen Kaldi (k2-fsa) contributors
+Licensed under the Apache License, Version 2.0.

@@ -1,0 +1,6 @@
+{
+  "name": "آوایار",
+  "description": "دستیار صوتی هوشمند آفلاین فارسی برای اندروید با تشخیص گفتار نموترون و تبدیل متن به گفتار تاینی‌آوا (صدای پریسا)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,4 @@
+Tiny-Ava Model Weights License (CC BY 4.0)
+Model Repository: https://huggingface.co/mehdi-hf/tiny-ava
+Required Attribution: Powered by tiny-ava (Mehdi Allahyari / OncillaAI)
+License URL: https://creativecommons.org/licenses/by/4.0/legalcode
